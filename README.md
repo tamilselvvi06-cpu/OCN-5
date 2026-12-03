@@ -133,6 +133,10 @@ plt.grid()
 plt.show()
 ```
 
+# Tabulation
+
+<img width="830" height="620" alt="image" src="https://github.com/user-attachments/assets/afb08b7e-09b9-4e65-b606-3a99e2727d5e" />
+
 
 ## Output
 <img width="571" height="455" alt="image" src="https://github.com/user-attachments/assets/b17fcd8d-e78f-4772-b79e-7a5c2b6509cd" />
