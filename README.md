@@ -132,10 +132,8 @@ plt.title("Attenuation vs Wavelength (Fog Condition)")
 plt.grid()
 plt.show()
 ```
-
-# Tabulation
-
-<img width="830" height="620" alt="image" src="https://github.com/user-attachments/assets/afb08b7e-09b9-4e65-b606-3a99e2727d5e" />
+## TABULATION 
+<img width="1280" height="942" alt="image" src="https://github.com/user-attachments/assets/abdef79f-5a62-4343-a5c6-e1c97f864a4d" />
 
 
 ## Output
